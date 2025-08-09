@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="untagged-196-4462fda"
+    android:compileSdkVersion="34"
+    android:compileSdkVersionCodename="14"
+    package="com.github.uiautomator"
+    platformBuildVersionCode="34"
+    platformBuildVersionName="14">
+    <uses-sdk
+        android:minSdkVersion="21"
+        android:targetSdkVersion="32"/>
+    <application
+        android:debuggable="true"
+        android:sharedUserId="android.uid.system"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"/>
+</manifest>
